@@ -1,5 +1,5 @@
 {
   "devDependencies": {
-    "supabase": "^1.207.9"
+    "supabase": "^3.6.0"
   }
 }
